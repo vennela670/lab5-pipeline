@@ -1,0 +1,5 @@
+"scripts": {
+  "test": "echo \"Test Passed\"",
+  "build": "echo \"Build Successful\"",
+  "lint": "echo \"Lint Passed\""
+}
