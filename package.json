@@ -1,5 +1,13 @@
-"scripts": {
-  "test": "echo \"Test Passed\"",
-  "build": "echo \"Build Successful\"",
-  "lint": "echo \"Lint Passed\""
+{
+  "name": "lab5-pipeline",
+  "version": "1.0.0",
+  "description": "CI/CD Lab 5",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Test Passed\"",
+    "build": "echo \"Build Successful\"",
+    "lint": "echo \"Lint Passed\""
+  },
+  "author": "",
+  "license": "ISC"
 }
